@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>เลี้ยงรุ่นพละกระบี่ รุ่นที่ 2 ครั้งที่ 22 ปี 2570</title>
+
+  <!-- โลโก้บนแท็บเบราว์เซอร์และไอคอนหน้าจอมือถือ -->
+  <link rel="icon" href="https://img2.pic.in.th/pic/40fd747b7311a3918b796c8bad296a1f.png" type="image/png">
+  <link rel="apple-touch-icon" href="https://img2.pic.in.th/pic/40fd747b7311a3918b796c8bad296a1f.png">
+  <meta name="theme-color" content="#10b981">
+
+  <!-- การ์ดพรีวิวเวลาส่งลิงก์ในกลุ่ม LINE / Facebook -->
+  <meta property="og:title" content="เลี้ยงรุ่นพละกระบี่ รุ่นที่ 2 ครั้งที่ 22 (ปี 2570)">
+  <meta property="og:description" content="วันเสาร์ที่ 3 เมษายน พ.ศ. 2570 ณ ปากเมงรีสอร์ท อ.สิเกา จ.ตรัง">
+  <meta property="og:image" content="https://img2.pic.in.th/pic/40fd747b7311a3918b796c8bad296a1f.png">
+  <meta property="og:type" content="website">
+
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden; /* ปิดสกรอลล์บาร์ซ้อนของหน้าต่างนอก */
+      background-color: #f4fbf6;
+    }
+
+    .iframe-wrapper {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh; /* รองรับความสูงหน้าจอมือถือแบบไดนามิก */
+      overflow: hidden;
+    }
+
+    /* ดันขอบบนของ iframe ขึ้นไปเพื่อซ่อนแถบของ Google Apps Script
+       (หากยังเห็นแถบเตือนสีเทาด้านบน สามารถปรับเลข -10px เป็น -26px หรือ -32px ได้) */
+    .iframe-wrapper iframe {
+      position: absolute;
+      top: -10px;
+      left: 0;
+      width: 100%;
+      height: calc(100vh + 10px);
+      height: calc(100dvh + 10px);
+      border: none;
+    }
+
+    /* สำหรับหน้าจอมือถือ */
+    @media (max-width: 768px) {
+      .iframe-wrapper iframe {
+        top: -12px;
+        height: calc(100vh + 12px);
+        height: calc(100dvh + 12px);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="iframe-wrapper">
+    <!-- ใส่ allow="clipboard-read; clipboard-write" เพื่อให้ปุ่มคัดลอกเลขบัญชี/พร้อมเพย์ทำงานผ่าน iframe ได้ -->
+    <iframe
+      src="https://script.google.com/macros/s/AKfycbzRFQtTIvvH39bUTJG4moVvsq69uUjo1IXd-ThqFepQsNf8YoJCs5sDjHVFV2JIbcOg/exec"
+      allow="clipboard-read; clipboard-write">
+    </iframe>
+  </div>
+
+</body>
+</html>
